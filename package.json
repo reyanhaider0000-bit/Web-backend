@@ -1,0 +1,20 @@
+{
+  "name": "web-backend",
+  "version": "1.0.0",
+  "description": "tutorial to backend",
+  "homepage": "https://github.com/reyanhaider0000-bit/Web-backend#readme",
+  "bugs": {
+    "url": "https://github.com/reyanhaider0000-bit/Web-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reyanhaider0000-bit/Web-backend.git"
+  },
+  "license": "ISC",
+  "author": "Reyan Haider",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
